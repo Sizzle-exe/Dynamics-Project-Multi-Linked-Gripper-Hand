@@ -1,0 +1,7 @@
+Metric,Value
+max_joint_err_deg,0.0838140416699097
+max_abs_link_err_deg,0.147324442933225
+settling_time_2deg_s,4.974
+damped_work_energy_err_J,6.0239642718507e-09
+conservative_rel_drift,4.6288001244821e-10
+cross_finger_sym_rad,0

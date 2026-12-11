@@ -1,0 +1,14 @@
+Metric,VersionB_Value
+Event_First_Contact_s,0.190958282020896
+Hold_Lift_mm,30.6455293509743
+Max_Tilt_deg,6.80343682050685e-08
+Hold_Fn_Finger1_N,3.8427982168621
+Hold_Ft_Finger1_N,0.0972393554126627
+Hold_SlipRatio_Finger1,0.0253043092352159
+Peak_JointTorque_Nm,1.5
+Total_Actuator_Work_mJ,129.579104172137
+Peak_Joint_AngJerk_radps3,6189524.31484958
+Peak_Link_LinJerk_mps3,36824.1430340863
+RMS_Link3_LinJerk_mps3,2151.65809965545
+Hold_Weight_Ratio,0.999999978561802
+Hold_Max_Table_N,0
